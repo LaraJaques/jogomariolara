@@ -103,7 +103,41 @@
     animation: clouds-animation 20s infinite linear;
 }
 
+.bullet{
+    position: absolute;
+    bottom: 256px;
+    width: 80px;
+    animation: bullet-animation 1s infinite linear;
+    height: 112px;
+}
+
+.turtle{
+    position: absolute;
+    bottom: 0;
+    width: 80px;
+    animation: turtle-animation 1s infinite linear;
+    height: 112px;
+}
+
 @keyframes pipe-animation {
+    from {
+        right: -80px;
+    }
+    to {
+        right: 100%
+    }
+}
+
+@keyframes bullet-animation {
+    from {
+        right: -80px;
+    }
+    to {
+        right: 100%
+    }
+}
+
+@keyframes turtle-animation {
     from {
         right: -80px;
     }

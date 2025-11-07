@@ -4,6 +4,13 @@ const gameOver = document.querySelector('.game-over');
 const score = document.querySelector('.score');
 const highScore = document.querySelector('#high-score');
 
+const gameAudio = new Audio('./sound/game.mp3');
+const JumpAudio = new Audio('./sound/jump.wav');
+const DieAudio = new Audio('./sound/mariodie.wav');
+const PowerUpAudio = new Audio('./sound/powerup.wav');
+
+gameAudio.play();
+
 const setCookie = function (name, value, expirationDays) {
     const date = new Date();
     date.setTime(date.getTime() + (expirationDays * 24 * 60 * 60 * 1000));
